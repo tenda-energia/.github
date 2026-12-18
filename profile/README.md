@@ -6,7 +6,7 @@ Desenvolvimento de soluções tecnológicas para a operação da Tenda Energia.
 
 | Projeto | Descrição |
 |---------|-----------|
-| CSMS | Plataforma de gerenciamento de carregadores elétricos (OCPP). |
+| (https://github.com/tenda-energia/charger-system) | Plataforma de gerenciamento de carregadores elétricos (OCPP). |
 | OCPP | Interface de comunicação com carregadores. |
 | DMS | Sistema de gestão documental e fluxo operacional. |
 | Portal | Portal interno da empresa. |
